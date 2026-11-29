@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T16:20:00+08:00",
+  "updatedAt": "2026-11-29T17:40:00+08:00",
   "plugins": [
     {
       "id": "lazer.netease",
@@ -152,15 +152,15 @@
       "author": "chuxuehaocai",
       "authorUrl": "https://github.com/chuxuehaocai",
       "type": "open-source",
-      "version": "1.0.0",
+      "version": "2.0.150",
       "license": "MIT",
       "repo": "https://github.com/chuxuehaocai/lazer_early_development_theme",
-      "download": "https://lazer.naominet.dev/plugin/chuxuehaocai/chuxuehaocai.lazer.theme.earlydev/1.0.0/chuxuehaocai.lazer.theme.earlydev.zip",
-      "sha256": "f57b64bf6e4f82102fc6b9f36a191fdafd05f4249451e5ae1c69976a00113861",
+      "download": "https://lazer.naominet.dev/plugin/chuxuehaocai/chuxuehaocai.lazer.theme.earlydev/2.0.150/chuxuehaocai.lazer.theme.earlydev.zip",
+      "sha256": "0592e81208c1548201b6ad4d3d6d76cddd8098519c691ae0481e5051b4299406",
       "platforms": ["windows", "macos", "linux", "android", "ios"],
       "tags": ["theme", "parchment", "clay", "ui", "lua"],
       "minAppVersion": "2.1.100",
-      "updatedAt": "2026-11-27"
+      "updatedAt": "2026-11-29"
     },
     {
       "id": "community.spotube.music",

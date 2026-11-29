@@ -188,6 +188,32 @@
       "tags": ["gateway", "spotube", "spotify", "lua", "lyrics", "streaming", "favorites"],
       "minAppVersion": "2.0.210",
       "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "chuxuehaocai.lazer.applemusic",
+      "name": {
+        "zh-CN": "Apple Music",
+        "zh-Hant": "Apple Music",
+        "ja": "Apple Music",
+        "en": "Apple Music"
+      },
+      "summary": {
+        "zh-CN": "Apple Music Lua Gateway：逆向 amp-api 实现搜索、专辑、歌手、歌单、排行榜、首页推荐与资料库收藏，免登录即可浏览全球曲库。根据逆向的 Android 客户端结果，整曲受 FairPlay 保护，插件播放 Apple 官方提供的 90 秒预览片段，并如实标注每个音源的加密状态。",
+        "zh-Hant": "Apple Music Lua Gateway：逆向 amp-api 實作搜尋、專輯、歌手、歌單、排行榜、首頁推薦與資料庫收藏，免登入即可瀏覽全球曲庫。依 Android 用戶端逆向結果，整曲受 FairPlay 保護，外掛播放 Apple 官方提供的 90 秒預覽片段，並如實標註每個音源的加密狀態。",
+        "ja": "Apple Music の Lua Gateway。amp-api を逆解析し、検索・アルバム・アーティスト・プレイリスト・ランキング・ホーム推薦・ライブラリお気に入りに対応。ログイン不要で世界のカタログを閲覧可能。Android クライアントの逆解析によりフル楽曲は FairPlay 保護と判明したため、Apple 公式の 90 秒プレビューを再生し、各音源の暗号化状態を明示します。",
+        "en": "A Lua gateway for Apple Music built on a reverse-engineered amp-api: search, albums, artists, playlists, charts, home recommendations, and library favourites, with no sign-in needed to browse the catalogue. Because the Android client shows full tracks are FairPlay-protected, playback uses Apple's official 90-second preview clips and reports each asset's encryption state honestly."
+      },
+      "author": "chuxuehaocai",
+      "authorUrl": "https://github.com/chuxuehaocai",
+      "type": "closed-source",
+      "version": "1.0.0",
+      "license": "Private",
+      "download": "https://lazer.naominet.dev/plugin/chuxuehaocai/chuxuehaocai.lazer.applemusic/1.0.0/chuxuehaocai.lazer.applemusic.zip",
+      "sha256": "18a753772cb38499b2472ebf50178dfe6670a79c29657688770268b38f74b16c",
+      "platforms": ["windows", "macos", "linux", "android", "ios", "web"],
+      "tags": ["gateway", "applemusic", "lua", "lyrics", "charts"],
+      "minAppVersion": "2.0.0",
+      "updatedAt": "2026-11-29"
     }
   ]
 }

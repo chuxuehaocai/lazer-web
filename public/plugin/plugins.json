@@ -209,7 +209,7 @@
       "version": "1.0.0",
       "license": "Private",
       "download": "https://lazer.naominet.dev/plugin/chuxuehaocai/chuxuehaocai.lazer.applemusic/1.0.0/chuxuehaocai.lazer.applemusic.zip",
-      "sha256": "18a753772cb38499b2472ebf50178dfe6670a79c29657688770268b38f74b16c",
+      "sha256": "14da9c3e063d0cac09cf652cd8ee126dbff847e1f9265d1835b262962bb127a8",
       "platforms": ["windows", "macos", "linux", "android", "ios", "web"],
       "tags": ["gateway", "applemusic", "lua", "lyrics", "charts"],
       "minAppVersion": "2.0.0",

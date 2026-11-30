@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T17:40:00+08:00",
+  "updatedAt": "2026-11-30T15:00:00+08:00",
   "plugins": [
     {
       "id": "lazer.netease",
@@ -18,14 +18,14 @@
       },
       "author": "Illusion",
       "type": "closed-source",
-      "version": "1.3.7",
+      "version": "1.3.8",
       "license": "Private",
-      "download": "https://lazer.naominet.dev/plugin/Illusion/lazer.netease/1.3.7/lazer.netease.zip",
-      "sha256": "2757d6b7b5398a3c6c84cdad9861966dbc68be51827a32ce4866653c16968710",
+      "download": "https://lazer.naominet.dev/plugin/Illusion/lazer.netease/1.3.8/lazer.netease.zip",
+      "sha256": "7e14b2ca9a937217dc6ff7f1888ac83cc35b72e4867f22e18c27ff5b9dc7052f",
       "platforms": ["windows", "macos", "linux", "android", "ios", "web"],
       "tags": ["gateway", "netease", "lua"],
       "minAppVersion": "2.0.0",
-      "updatedAt": "2026-11-29"
+      "updatedAt": "2026-11-30"
     },
     {
       "id": "lazer.kugou",

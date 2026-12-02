@@ -1,7 +1,32 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T15:00:00+08:00",
+  "updatedAt": "2026-12-02T00:00:00+08:00",
   "plugins": [
+    {
+      "id": "lazer.theme.endfield",
+      "name": "Endfield",
+      "summary": {
+        "zh-CN": "纸白与炭黑双主题，配亮黄播放键、切角导航和音乐库计数。完整外观需要支持新版主题接口的 Lazer Nextgen。",
+        "zh-Hant": "紙白與炭黑雙主題，搭配亮黃播放鍵、切角導覽和音樂庫計數。完整外觀需要支援新版主題介面的 Lazer Nextgen。",
+        "ja": "紙白と墨黒のテーマに、鮮やかな黄色の再生ボタン、角を落としたナビゲーション、ライブラリの件数表示を組み合わせました。すべての表示には新しいテーマ API に対応した Lazer Nextgen が必要です。",
+        "en": "Paper-white and charcoal themes with yellow playback controls, clipped corners and library counts. The full appearance requires Lazer Nextgen with the updated theme API."
+      },
+      "author": "chuxuehaocai",
+      "authorUrl": "https://github.com/chuxuehaocai",
+      "type": "closed-source",
+      "version": "1.0.0",
+      "download": "https://lazer.naominet.dev/plugin/chuxuehaocai/lazer.theme.endfield/1.0.0/lazer.theme.endfield.zip",
+      "sha256": "5e57b53a316803726ae275e9cb18a784889e092577b241355e9c4d54da0063ce",
+      "platforms": [
+        "windows"
+      ],
+      "tags": [
+        "theme",
+        "ui",
+        "wasm"
+      ],
+      "updatedAt": "2026-12-02"
+    },
     {
       "id": "lazer.netease",
       "name": {

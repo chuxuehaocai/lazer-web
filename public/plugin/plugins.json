@@ -25,6 +25,7 @@
         "ui",
         "wasm"
       ],
+      "minAppVersion": "2.1.300",
       "updatedAt": "2026-12-02"
     },
     {

@@ -70,15 +70,15 @@
       "author": "VincentZyu",
       "authorUrl": "https://github.com/VincentZyu233",
       "type": "open-source",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "license": "MIT",
       "repo": "https://github.com/VincentZyu233/lazer-plugin-kugou",
-      "download": "https://lazer.naominet.dev/plugin/VincentZyu/lazer.kugou/0.2.1/lazer.kugou.zip",
-      "sha256": "a6fe6325f07590543c2729d6428b334aaf05927f25118c63ef9a17a489cd672a",
+      "download": "https://lazer.naominet.dev/plugin/VincentZyu/lazer.kugou/0.2.2/lazer.kugou.zip",
+      "sha256": "05288e575621e12565d634b08164bfcba134c104e68f9b696f299ab3294b01ed",
       "platforms": ["windows", "macos", "linux", "android", "ios", "web"],
       "tags": ["gateway", "kugou", "lua"],
       "minAppVersion": "2.0.0",
-      "updatedAt": "2026-11-17"
+      "updatedAt": "2026-12-05"
     },
     {
       "id": "lazer.youtube",

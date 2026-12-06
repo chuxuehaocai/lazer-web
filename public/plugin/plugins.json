@@ -239,6 +239,33 @@
       "tags": ["gateway", "applemusic", "lua", "lyrics", "charts"],
       "minAppVersion": "2.0.0",
       "updatedAt": "2026-11-29"
+    },
+    {
+      "id": "lazer.linux",
+      "name": {
+        "zh-CN": "Lazer Linux",
+        "zh-Hant": "Lazer Linux",
+        "ja": "Lazer Linux",
+        "en": "Lazer Linux"
+      },
+      "summary": {
+        "zh-CN": "把 Alpine Linux 终端嵌入 Lazer 插件页，提供可写 128 MiB 系统盘、可调 CPU 和内存，以及移动端 Ctrl、Tab 等特殊键。",
+        "zh-Hant": "把 Alpine Linux 終端嵌入 Lazer 外掛頁，提供可寫 128 MiB 系統盤、可調 CPU 和記憶體，以及行動端 Ctrl、Tab 等特殊鍵。",
+        "ja": "Alpine Linux ターミナルを Lazer のプラグインページに組み込み、書き込み可能な 128 MiB システムディスク、CPU とメモリの調整、モバイル向けの Ctrl・Tab などの特殊キーを提供します。",
+        "en": "An embedded Alpine Linux terminal for Lazer with a writable 128 MiB system disk, adjustable CPU and memory, and mobile Ctrl, Tab, and other special keys."
+      },
+      "author": "chuxuehaocai",
+      "authorUrl": "https://github.com/chuxuehaocai",
+      "type": "closed-source",
+      "version": "1.1.0",
+      "license": "MIT",
+      "download": "https://lazer.naominet.dev/plugin/chuxuehaocai/lazer.linux/1.1.0/lazer.linux.zip",
+      "sha256": "e0aae5861eb278453dd30f21987d09dbd4ea2a86855ee102428a67ec9764167f",
+      "homepage": "https://github.com/pithings/unkernel",
+      "platforms": ["windows", "macos", "linux", "android", "ios", "web"],
+      "tags": ["wasm", "linux", "terminal", "alpine", "console", "virtual-machine"],
+      "minAppVersion": "2.1.300",
+      "updatedAt": "2026-12-07"
     }
   ]
 }

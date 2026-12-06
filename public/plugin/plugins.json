@@ -18,7 +18,11 @@
       "download": "https://lazer.naominet.dev/plugin/chuxuehaocai/lazer.theme.endfield/1.0.0/lazer.theme.endfield.zip",
       "sha256": "5e57b53a316803726ae275e9cb18a784889e092577b241355e9c4d54da0063ce",
       "platforms": [
-        "windows"
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios"
       ],
       "tags": [
         "theme",

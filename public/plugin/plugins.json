@@ -66,23 +66,23 @@
         "en": "Kugou Music"
       },
       "summary": {
-        "zh-CN": "酷狗音乐 Lua Gateway 插件，支持动感逐字歌词 (KRC)、双语翻译与罗马音音译、歌曲评论区、高品质播放、自建与推荐歌单、私人电台与登录。",
-        "zh-Hant": "酷狗音樂 Lua Gateway 外掛，支援動感逐字歌詞 (KRC)、雙語翻譯與羅馬音音譯、歌曲評論區、高音質播放、自建與推薦歌單、私人電台與登入。",
-        "ja": "Kugou Music の Lua Gateway プラグイン。動感歌詞 (KRC)、バイリンガル翻訳とローマ字音訳、楽曲コメント、高音質再生、プレイリスト、おすすめラジオ、ログインに対応。",
-        "en": "A Lua gateway plugin for Kugou Music with word-by-word lyrics (KRC), bilingual translation and romanization, song comments, HD streaming, custom and cloud playlists, radio, and sign-in."
+        "zh-CN": "登录酷狗音乐，在 Lazer 中创建云端歌单、添加歌曲、收藏专辑和公开歌单。支持高品质播放、KRC 逐字歌词、双语翻译、罗马音、评论和私人电台。",
+        "zh-Hant": "登入酷狗音樂，在 Lazer 中建立雲端歌單、新增歌曲、收藏專輯和公開歌單。支援高音質播放、KRC 逐字歌詞、雙語翻譯、羅馬拼音、評論和私人電台。",
+        "ja": "Kugou Music にログインして、Lazer でクラウドプレイリストを作成し、曲を追加できます。アルバムや公開プレイリストのお気に入り登録、高音質再生、KRC 同期歌詞、対訳、ローマ字表記、コメント、パーソナルラジオに対応。",
+        "en": "Sign in to Kugou Music to create cloud playlists, add songs, and save albums and public playlists in Lazer. Enjoy high-quality audio, word-by-word KRC lyrics, translations, romanization, comments, and personal radio."
       },
       "author": "VincentZyu",
       "authorUrl": "https://github.com/VincentZyu233",
       "type": "open-source",
-      "version": "0.2.2",
+      "version": "0.3.3",
       "license": "MIT",
       "repo": "https://github.com/VincentZyu233/lazer-plugin-kugou",
-      "download": "https://lazer.naominet.dev/plugin/VincentZyu/lazer.kugou/0.2.2/lazer.kugou.zip",
-      "sha256": "05288e575621e12565d634b08164bfcba134c104e68f9b696f299ab3294b01ed",
+      "download": "https://lazer.naominet.dev/plugin/VincentZyu/lazer.kugou/0.3.3/lazer.kugou.zip",
+      "sha256": "db929cfea886dbfea436bcb7a4c4220ea1d6a9b220bb352cb52e24540b6f7610",
       "platforms": ["windows", "macos", "linux", "android", "ios", "web"],
       "tags": ["gateway", "kugou", "lua"],
       "minAppVersion": "2.0.0",
-      "updatedAt": "2026-12-05"
+      "updatedAt": "2026-12-19"
     },
     {
       "id": "lazer.youtube",

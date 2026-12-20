@@ -128,15 +128,15 @@
       "author": "VincentZyuLive",
       "authorUrl": "https://github.com/VincentZyuLive",
       "type": "open-source",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "license": "MIT",
       "repo": "https://github.com/VincentZyuLive/lazer-plugin-ws-server-bridge",
-      "download": "https://lazer.naominet.dev/plugin/VincentZyuLive/lazer.ws.bridge/0.2.0/lazer.ws.bridge.zip",
-      "sha256": "1dcd828715ae4871b15404ec58aa48654bb2d861973bff182e4e2ee39309fb9a",
+      "download": "https://lazer.naominet.dev/plugin/VincentZyuLive/lazer.ws.bridge/0.2.1/lazer.ws.bridge.zip",
+      "sha256": "d65c29f4c821e8b8f696eb2f79de3459e1e09da331dd5473c744246392c2e199",
       "platforms": ["windows", "macos", "linux", "android"],
       "tags": ["websocket", "splayer", "obs", "bridge", "lua"],
       "minAppVersion": "2.1.0",
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-12-13"
     },
     {
       "id": "community.bilibili.music",

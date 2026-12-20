@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T00:00:00+08:00",
+  "updatedAt": "2026-12-14T20:00:00+08:00",
   "plugins": [
     {
       "id": "lazer.theme.endfield",
@@ -147,23 +147,23 @@
         "en": "Bilibili"
       },
       "summary": {
-        "zh-CN": "把 B 站当作曲库的 Lua Gateway：扫码 / Cookie 登录、WBI 签名搜索、音质自选播放、视频 AI 字幕同步歌词、收藏夹、排行榜与评论区；首页「新发行」现读 playlist 歌单式长音频深池，每次重调随机换 16 格。",
-        "zh-Hant": "把 B 站當作曲庫的 Lua Gateway：掃碼 / Cookie 登入、WBI 簽名搜尋、音質自選播放、影片 AI 字幕同步歌詞、收藏夾、排行榜與留言區；首頁「新發行」現讀 playlist 歌單式長音訊深池，每次重調随機換 16 格。",
-        "ja": "Bilibili を音楽ライブラリとして使う Lua Gateway。QR／Cookie ログイン、WBI 署名検索、音質選択ストリーミング、動画 AI 字幕による同期歌詞、お気に入り、ランキング、コメントに対応。ホームの新着棚は playlist 形式のロング音源プールに切り替わり、再読み込みごとに 16 件がランダムに変わります。",
-        "en": "A Lua gateway that turns Bilibili into a music library, with QR and cookie sign-in, WBI-signed search, selectable audio quality, lyrics from the video's own AI subtitles, favorites, charts, and comments. The home new-release shelf now reads a playlist long-form audio pool and draws 16 fresh picks on every reload."
+        "zh-CN": "把 B 站当作曲库的 Lua Gateway：扫码 / Cookie 登录、WBI 签名搜索、音质自选播放、视频 AI 字幕同步歌词、收藏夹与排行榜、漫游电台；首页「新发行」读 playlist 歌单式长音频深池并每次随机换 16 格。v0.8.0 适配 Lazer 2.1.300：恢复收藏夹编辑能力门控、CDN 拒绝后自动换链、正在播放页可查 BV 号与简介、设置页可切歌词源与清缓存。",
+        "zh-Hant": "把 B 站當作曲庫的 Lua Gateway：掃碼 / Cookie 登入、WBI 簽名搜尋、音質自選播放、影片 AI 字幕同步歌詞、收藏夾與排行榜、漫遊電台；首頁「新發行」讀 playlist 歌單式長音訊深池並每次隨機換 16 格。v0.8.0 適配 Lazer 2.1.300：恢復收藏夾編輯能力門控、CDN 拒絕後自動換鏈、正在播放頁可查 BV 號與簡介、設定頁可切歌詞源與清快取。",
+        "ja": "Bilibili を音楽ライブラリとして使う Lua Gateway。QR／Cookie ログイン、WBI 署名検索、音質選択ストリーミング、動画 AI 字幕による同期歌詞、お気に入り、ランキング、ラジオに対応。ホームの新着棚は playlist 形式のロング音源プールから毎回 16 件をランダムに抽選。v0.8.0 は Lazer 2.1.300 に対応し、プレイリスト編集の権限ゲート復旧、CDN 拒否時の自動切り替え、再生中ページでの BV 番号・概要表示、設定画面での歌詞ソース切替とキャッシュ削除を追加。",
+        "en": "A Lua gateway that turns Bilibili into a music library, with QR and cookie sign-in, WBI-signed search, selectable audio quality, lyrics from the video's own AI subtitles, favorites, charts, and a personal radio. The home new-release shelf reads a playlist long-form audio pool and draws 16 fresh picks on every reload. v0.8.0 targets Lazer 2.1.300: restores the playlist-editing capability gate, rotates to a backup CDN when one is rejected, adds a now-playing info page with BV id and summary, and adds searchable settings for the lyrics source and cache clearing."
       },
       "author": "YG",
       "authorUrl": "https://github.com/kumthor",
       "type": "open-source",
-      "version": "0.7.0",
+      "version": "0.8.0",
       "license": "MIT",
       "repo": "https://github.com/kumthor/lazer-plugin-bilibili",
-      "download": "https://lazer.naominet.dev/plugin/YG/community.bilibili.music/0.7.0/community.bilibili.music.zip",
-      "sha256": "239a730ff32de3f0de1bcc1371dda6257456a2360b2f0fd65f21874459dfbcaa",
+      "download": "https://lazer.naominet.dev/plugin/YG/community.bilibili.music/0.8.0/community.bilibili.music.zip",
+      "sha256": "04cbb4a5c95b2a0312b55e9958b8dfe7b8a735823ad90ea2ae690c10df9864e5",
       "platforms": ["windows", "macos", "linux", "android", "ios"],
       "tags": ["gateway", "bilibili", "lua", "lyrics", "streaming"],
-      "minAppVersion": "2.1.150",
-      "updatedAt": "2026-12-04"
+      "minAppVersion": "2.1.300",
+      "updatedAt": "2026-12-14"
     },
     {
       "id": "chuxuehaocai.lazer.theme.earlydev",
